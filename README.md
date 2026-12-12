@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="thunderbird-attachment-gallery header" width="100%"></p>
+
 # Attachment Gallery
 
 See every attachment in a conversation without opening another application. Attachment Gallery lists the files in the message you are reading and in the rest of that conversation. Open a picture, a PDF, a sound or video clip, a text file, or the text of an Office document in Thunderbird. Nothing is uploaded.
